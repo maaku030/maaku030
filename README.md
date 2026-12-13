@@ -1,7 +1,7 @@
 <!-- Typing SVG Header -->
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Hello%2C+World!+I'm+%5BYour+Name%5D.;Systems+Programming+%7C+Competitive+Coding;Building+Cool+Stuff+with+C%2B%2B+%26+Python" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hello%2C+World!+I'm+Maaku.;Competitive+Programmer+%26+Builder;Exploring+Systems%2C+Web+%26+AI" alt="Typing SVG" />
   </a>
 </div>
 
@@ -13,16 +13,16 @@
     <td width="50%" valign="top">
       <h3><code>$ whoami</code></h3>
       <pre>
-OS:       Builder / Problem Solver
+User:      maaku030
+Focus:     Algorithms, Systems & AI
 Languages: C++, C, Python, HTML/CSS
-Focus:    Algorithms, Systems & AI
-Status:   Grinding DSA & building projects
+Status:    Solving problems & building projects
       </pre>
     </td>
     <td width="50%" valign="top">
       <h3><code>$ cat tech_stack.txt</code></h3>
       <p>
-        <b>Systems & CP:</b><br/>
+        <b>Systems & Competitive Programming:</b><br/>
         <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" />
         <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
       </p>
@@ -41,31 +41,34 @@ Status:   Grinding DSA & building projects
 
 <br/>
 
-<!-- Stats Grid (GitHub + LeetCode Only) -->
+<!-- Stats Grid -->
 <div align="center">
   <h3><code>$ ./show_stats.sh</code></h3>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
-  <img height="165em" src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=maaku030&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117" />
+  <img height="165em" src="https://leetcard.jacoblin.cool/Maaku_Liv?theme=dark&font=JetBrains%20Mono&ext=heatmap" />
+  
+  <!-- Uncomment the line below whenever you want to display Codeforces stats -->
+  <!-- <img height="165em" src="https://codeforces-readme-stats.vercel.app/api/card?username=Maaku_030&theme=tokyonight" /> -->
 </div>
 
 <br/>
 
 <!-- Contribution Graph -->
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="95%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=maaku030&bg_color=0D1117&color=58A6FF&line=58A6FF&point=FFFFFF&area=true&hide_border=true" width="95%" />
 </div>
 
 <br/>
 
-<!-- Connect Links -->
+<!-- Profiles & Links -->
 <div align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/">
+  <a href="https://leetcode.com/u/Maaku_Liv/">
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <!-- Uncomment the block below later if you want a Codeforces button too -->
+  <!--
+  <a href="https://codeforces.com/profile/Maaku_030">
+    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" />
   </a>
-  <a href="mailto:your.email@example.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  -->
 </div>
